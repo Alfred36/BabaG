@@ -12,6 +12,7 @@ import net.minecraft.server.MinecraftServer;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.InteractionHand;
+import net.minecraft.world.entity.item.ItemEntity;
 import net.minecraft.world.item.ItemStack;
 
 import net.fabricmc.fabric.api.networking.v1.PayloadTypeRegistry;
@@ -158,8 +159,9 @@ public final class ServerNet {
 	}
 
 	private static void give(ServerPlayer player, ItemStack stack) {
-		if (!player.addItem(stack)) {
-			player.drop(stack, false);
+		if (!player.addItem(stack) && player.level() instanceof ServerLevel level) {
+			ItemEntity drop = new ItemEntity(level, player.getX(), player.getY() + 0.5, player.getZ(), stack);
+			level.addFreshEntity(drop);
 		}
 	}
 
