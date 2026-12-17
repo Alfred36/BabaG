@@ -1,0 +1,12 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"category": "misc",
+	"ingredients": [
+		"minecraft:painting",
+		"minecraft:paper"
+	],
+	"result": {
+		"id": "customimages:custom_painting",
+		"count": 1
+	}
+}

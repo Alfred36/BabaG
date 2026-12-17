@@ -1,0 +1,12 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"category": "misc",
+	"ingredients": [
+		"minecraft:map",
+		"minecraft:paper"
+	],
+	"result": {
+		"id": "customimages:custom_map",
+		"count": 1
+	}
+}

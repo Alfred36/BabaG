@@ -1,0 +1,27 @@
+{
+	"schemaVersion": 1,
+	"id": "customimages",
+	"version": "${version}",
+	"name": "Custom Images",
+	"description": "Import your own PNG/JPG images and use them as custom maps, paintings and item frame pictures.",
+	"authors": [
+		"Custom Images"
+	],
+	"license": "MIT",
+	"icon": "assets/customimages/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"dev.customimages.CustomImagesMod"
+		],
+		"client": [
+			"dev.customimages.client.CustomImagesClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.4",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
